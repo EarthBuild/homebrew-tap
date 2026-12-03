@@ -1,5 +1,5 @@
 VERSION 0.8
-FROM ghcr.io/homebrew/brew:7.0.16
+FROM ghcr.io/homebrew/brew:7.0.19
 ENV NONINTERACTIVE=1
 ENV HOMEBREW_NO_AUTO_UPDATE=1
 RUN mkdir -p /home/linuxbrew/earthbuild-tap && \
